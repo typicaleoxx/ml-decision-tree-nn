@@ -2,35 +2,28 @@
 
 This project fixes an older machine learning notebook for the UCI Forest Fires dataset.
 
-## What I fixed
+## what i fixed
 
-- Fixed the decision tree classifier section.
-- Added nearest neighbors with feature scaling.
-- Added a balanced decision tree using `class_weight='balanced'`.
-- Added macro F1 and weighted F1 for each classifier.
-- Added confusion matrices and classification reports.
-- Added written analysis for TODO sections.
-- Added Titanic decision tree analysis for extra credit.
+- fixed the decision tree classifier section.
+- added nearest neighbors with feature scaling.
+- added a balanced decision tree using `class_weight='balanced'`.
+- added macro f1 and weighted f1 for each classifier.
+- added confusion matrices and classification reports.
+- added written analysis for todo sections.
+- added titanic decision tree analysis for extra credit.
 
-## How to run
+## how to run
 
-1. Install dependencies.
+1. install dependencies.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-2. Start Jupyter.
+2. start jupyter.
 
 ```bash
 jupyter notebook
 ```
 
-3. Open `Lab3_decision_tree.ipynb` and run all cells.
-
-## Commit
-
-```bash
-git add README.md
-git commit -m "docs add run instructions"
-```
+3. open `Lab3_decision_tree.ipynb` and run all cells.
